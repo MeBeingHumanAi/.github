@@ -1,0 +1,2 @@
+# .github
+MeBeingHumanAi org profile
